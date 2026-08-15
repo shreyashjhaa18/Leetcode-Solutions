@@ -28,6 +28,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0067-add-binary](https://github.com/shreyashjhaa18/Leetcode-Solutions/tree/master/0067-add-binary) |
 | [0069-sqrtx](https://github.com/shreyashjhaa18/Leetcode-Solutions/tree/master/0069-sqrtx) |
 | [0189-rotate-array](https://github.com/shreyashjhaa18/Leetcode-Solutions/tree/master/0189-rotate-array) |
+| [0258-add-digits](https://github.com/shreyashjhaa18/Leetcode-Solutions/tree/master/0258-add-digits) |
 ## Binary Search
 |  |
 | ------- |
@@ -122,6 +123,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0067-add-binary](https://github.com/shreyashjhaa18/Leetcode-Solutions/tree/master/0067-add-binary) |
+| [0258-add-digits](https://github.com/shreyashjhaa18/Leetcode-Solutions/tree/master/0258-add-digits) |
 ## Newton's Method
 |  |
 | ------- |
@@ -175,4 +177,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0240-search-a-2d-matrix-ii](https://github.com/shreyashjhaa18/Leetcode-Solutions/tree/master/0240-search-a-2d-matrix-ii) |
+## Number Theory
+|  |
+| ------- |
+| [0258-add-digits](https://github.com/shreyashjhaa18/Leetcode-Solutions/tree/master/0258-add-digits) |
 <!---LeetCode Topics End-->
