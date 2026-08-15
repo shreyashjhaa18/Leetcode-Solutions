@@ -15,6 +15,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0066-plus-one](https://github.com/shreyashjhaa18/Leetcode-Solutions/tree/master/0066-plus-one) |
 | [0078-subsets](https://github.com/shreyashjhaa18/Leetcode-Solutions/tree/master/0078-subsets) |
 | [0084-largest-rectangle-in-histogram](https://github.com/shreyashjhaa18/Leetcode-Solutions/tree/master/0084-largest-rectangle-in-histogram) |
+| [0169-majority-element](https://github.com/shreyashjhaa18/Leetcode-Solutions/tree/master/0169-majority-element) |
 ## Math
 |  |
 | ------- |
@@ -67,6 +68,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0001-two-sum](https://github.com/shreyashjhaa18/Leetcode-Solutions/tree/master/0001-two-sum) |
 | [0013-roman-to-integer](https://github.com/shreyashjhaa18/Leetcode-Solutions/tree/master/0013-roman-to-integer) |
+| [0169-majority-element](https://github.com/shreyashjhaa18/Leetcode-Solutions/tree/master/0169-majority-element) |
 ## Trie
 |  |
 | ------- |
@@ -136,4 +138,20 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/shreyashjhaa18/Leetcode-Solutions/tree/master/0094-binary-tree-inorder-traversal) |
 | [0144-binary-tree-preorder-traversal](https://github.com/shreyashjhaa18/Leetcode-Solutions/tree/master/0144-binary-tree-preorder-traversal) |
+## Divide and Conquer
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/shreyashjhaa18/Leetcode-Solutions/tree/master/0169-majority-element) |
+## Sorting
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/shreyashjhaa18/Leetcode-Solutions/tree/master/0169-majority-element) |
+## Counting
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/shreyashjhaa18/Leetcode-Solutions/tree/master/0169-majority-element) |
+## Boyer–Moore Majority Vote Algorithm
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/shreyashjhaa18/Leetcode-Solutions/tree/master/0169-majority-element) |
 <!---LeetCode Topics End-->
