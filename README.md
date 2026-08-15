@@ -13,6 +13,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/shreyashjhaa18/Leetcode-Solutions/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0035-search-insert-position](https://github.com/shreyashjhaa18/Leetcode-Solutions/tree/master/0035-search-insert-position) |
 | [0066-plus-one](https://github.com/shreyashjhaa18/Leetcode-Solutions/tree/master/0066-plus-one) |
+| [0078-subsets](https://github.com/shreyashjhaa18/Leetcode-Solutions/tree/master/0078-subsets) |
 ## Math
 |  |
 | ------- |
@@ -94,10 +95,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0022-generate-parentheses](https://github.com/shreyashjhaa18/Leetcode-Solutions/tree/master/0022-generate-parentheses) |
+| [0078-subsets](https://github.com/shreyashjhaa18/Leetcode-Solutions/tree/master/0078-subsets) |
 ## Bit Manipulation
 |  |
 | ------- |
 | [0067-add-binary](https://github.com/shreyashjhaa18/Leetcode-Solutions/tree/master/0067-add-binary) |
+| [0078-subsets](https://github.com/shreyashjhaa18/Leetcode-Solutions/tree/master/0078-subsets) |
 ## Simulation
 |  |
 | ------- |
