@@ -21,6 +21,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0240-search-a-2d-matrix-ii](https://github.com/shreyashjhaa18/Leetcode-Solutions/tree/master/0240-search-a-2d-matrix-ii) |
 | [0268-missing-number](https://github.com/shreyashjhaa18/Leetcode-Solutions/tree/master/0268-missing-number) |
 | [0287-find-the-duplicate-number](https://github.com/shreyashjhaa18/Leetcode-Solutions/tree/master/0287-find-the-duplicate-number) |
+| [0746-min-cost-climbing-stairs](https://github.com/shreyashjhaa18/Leetcode-Solutions/tree/master/0746-min-cost-climbing-stairs) |
 ## Math
 |  |
 | ------- |
@@ -120,6 +121,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0022-generate-parentheses](https://github.com/shreyashjhaa18/Leetcode-Solutions/tree/master/0022-generate-parentheses) |
 | [0509-fibonacci-number](https://github.com/shreyashjhaa18/Leetcode-Solutions/tree/master/0509-fibonacci-number) |
+| [0746-min-cost-climbing-stairs](https://github.com/shreyashjhaa18/Leetcode-Solutions/tree/master/0746-min-cost-climbing-stairs) |
 ## Backtracking
 |  |
 | ------- |
