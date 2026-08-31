@@ -23,6 +23,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0268-missing-number](https://github.com/shreyashjhaa18/Leetcode-Solutions/tree/master/0268-missing-number) |
 | [0287-find-the-duplicate-number](https://github.com/shreyashjhaa18/Leetcode-Solutions/tree/master/0287-find-the-duplicate-number) |
 | [0746-min-cost-climbing-stairs](https://github.com/shreyashjhaa18/Leetcode-Solutions/tree/master/0746-min-cost-climbing-stairs) |
+| [3940-limit-occurrences-in-sorted-array](https://github.com/shreyashjhaa18/Leetcode-Solutions/tree/master/3940-limit-occurrences-in-sorted-array) |
 ## Math
 |  |
 | ------- |
@@ -53,6 +54,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/shreyashjhaa18/Leetcode-Solutions/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0189-rotate-array](https://github.com/shreyashjhaa18/Leetcode-Solutions/tree/master/0189-rotate-array) |
 | [0287-find-the-duplicate-number](https://github.com/shreyashjhaa18/Leetcode-Solutions/tree/master/0287-find-the-duplicate-number) |
+| [3940-limit-occurrences-in-sorted-array](https://github.com/shreyashjhaa18/Leetcode-Solutions/tree/master/3940-limit-occurrences-in-sorted-array) |
 ## String
 |  |
 | ------- |
