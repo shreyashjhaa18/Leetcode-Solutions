@@ -12,6 +12,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0027-remove-element](https://github.com/shreyashjhaa18/Leetcode-Solutions/tree/master/0027-remove-element) |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/shreyashjhaa18/Leetcode-Solutions/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0035-search-insert-position](https://github.com/shreyashjhaa18/Leetcode-Solutions/tree/master/0035-search-insert-position) |
+| [0055-jump-game](https://github.com/shreyashjhaa18/Leetcode-Solutions/tree/master/0055-jump-game) |
 | [0056-merge-intervals](https://github.com/shreyashjhaa18/Leetcode-Solutions/tree/master/0056-merge-intervals) |
 | [0066-plus-one](https://github.com/shreyashjhaa18/Leetcode-Solutions/tree/master/0066-plus-one) |
 | [0078-subsets](https://github.com/shreyashjhaa18/Leetcode-Solutions/tree/master/0078-subsets) |
@@ -128,6 +129,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0022-generate-parentheses](https://github.com/shreyashjhaa18/Leetcode-Solutions/tree/master/0022-generate-parentheses) |
+| [0055-jump-game](https://github.com/shreyashjhaa18/Leetcode-Solutions/tree/master/0055-jump-game) |
 | [0070-climbing-stairs](https://github.com/shreyashjhaa18/Leetcode-Solutions/tree/master/0070-climbing-stairs) |
 | [0509-fibonacci-number](https://github.com/shreyashjhaa18/Leetcode-Solutions/tree/master/0509-fibonacci-number) |
 | [0746-min-cost-climbing-stairs](https://github.com/shreyashjhaa18/Leetcode-Solutions/tree/master/0746-min-cost-climbing-stairs) |
@@ -233,4 +235,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0056-merge-intervals](https://github.com/shreyashjhaa18/Leetcode-Solutions/tree/master/0056-merge-intervals) |
+## Greedy
+|  |
+| ------- |
+| [0055-jump-game](https://github.com/shreyashjhaa18/Leetcode-Solutions/tree/master/0055-jump-game) |
 <!---LeetCode Topics End-->
