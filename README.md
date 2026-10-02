@@ -174,6 +174,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/shreyashjhaa18/Leetcode-Solutions/tree/master/0094-binary-tree-inorder-traversal) |
 | [0100-same-tree](https://github.com/shreyashjhaa18/Leetcode-Solutions/tree/master/0100-same-tree) |
+| [0101-symmetric-tree](https://github.com/shreyashjhaa18/Leetcode-Solutions/tree/master/0101-symmetric-tree) |
 | [0144-binary-tree-preorder-traversal](https://github.com/shreyashjhaa18/Leetcode-Solutions/tree/master/0144-binary-tree-preorder-traversal) |
 | [0257-binary-tree-paths](https://github.com/shreyashjhaa18/Leetcode-Solutions/tree/master/0257-binary-tree-paths) |
 | [2385-amount-of-time-for-binary-tree-to-be-infected](https://github.com/shreyashjhaa18/Leetcode-Solutions/tree/master/2385-amount-of-time-for-binary-tree-to-be-infected) |
@@ -182,6 +183,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/shreyashjhaa18/Leetcode-Solutions/tree/master/0094-binary-tree-inorder-traversal) |
 | [0100-same-tree](https://github.com/shreyashjhaa18/Leetcode-Solutions/tree/master/0100-same-tree) |
+| [0101-symmetric-tree](https://github.com/shreyashjhaa18/Leetcode-Solutions/tree/master/0101-symmetric-tree) |
 | [0144-binary-tree-preorder-traversal](https://github.com/shreyashjhaa18/Leetcode-Solutions/tree/master/0144-binary-tree-preorder-traversal) |
 | [0257-binary-tree-paths](https://github.com/shreyashjhaa18/Leetcode-Solutions/tree/master/0257-binary-tree-paths) |
 | [2385-amount-of-time-for-binary-tree-to-be-infected](https://github.com/shreyashjhaa18/Leetcode-Solutions/tree/master/2385-amount-of-time-for-binary-tree-to-be-infected) |
@@ -190,6 +192,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/shreyashjhaa18/Leetcode-Solutions/tree/master/0094-binary-tree-inorder-traversal) |
 | [0100-same-tree](https://github.com/shreyashjhaa18/Leetcode-Solutions/tree/master/0100-same-tree) |
+| [0101-symmetric-tree](https://github.com/shreyashjhaa18/Leetcode-Solutions/tree/master/0101-symmetric-tree) |
 | [0144-binary-tree-preorder-traversal](https://github.com/shreyashjhaa18/Leetcode-Solutions/tree/master/0144-binary-tree-preorder-traversal) |
 | [0257-binary-tree-paths](https://github.com/shreyashjhaa18/Leetcode-Solutions/tree/master/0257-binary-tree-paths) |
 | [2385-amount-of-time-for-binary-tree-to-be-infected](https://github.com/shreyashjhaa18/Leetcode-Solutions/tree/master/2385-amount-of-time-for-binary-tree-to-be-infected) |
@@ -234,6 +237,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0100-same-tree](https://github.com/shreyashjhaa18/Leetcode-Solutions/tree/master/0100-same-tree) |
+| [0101-symmetric-tree](https://github.com/shreyashjhaa18/Leetcode-Solutions/tree/master/0101-symmetric-tree) |
 | [2385-amount-of-time-for-binary-tree-to-be-infected](https://github.com/shreyashjhaa18/Leetcode-Solutions/tree/master/2385-amount-of-time-for-binary-tree-to-be-infected) |
 ## Memoization
 |  |
